@@ -49,7 +49,7 @@ def contract_months(now=None):
     m1y, m1m = (y + 1, 1) if m == 12 else (y, m + 1)
 
     qm = next((q for q in QUARTER_MONTHS if q > m1m), QUARTER_MONTHS[0])
-    qy = y if qm > m1m else y + 1
+    qy = m1y if qm > m1m else m1y + 1
     if qm == 3:
         q2y, q2m = qy, 6
     elif qm == 6:

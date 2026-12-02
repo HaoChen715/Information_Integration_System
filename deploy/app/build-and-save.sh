@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-TAG=${TAG:-0.29.4}
+TAG=${TAG:-0.29.5}
 POSTGRES_IMAGE=${POSTGRES_IMAGE:-postgres:16-alpine}
 OUT=${OUT:-dist}
 mkdir -p "$OUT"
